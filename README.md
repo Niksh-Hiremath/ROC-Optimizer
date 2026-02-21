@@ -8,6 +8,12 @@ Unlike Adam or RMSprop, which adapt step sizes based on gradient statistics, ROC
 
 ---
 
+### Report
+
+View complete report [here](https://github.com/Niksh-Hiremath/ROC-Optimizer/blob/main/Optimization%20Project%20Report.pdf).
+
+---
+
 ## Motivation
 
 Standard first-order optimizers suffer from a geometric limitation:
